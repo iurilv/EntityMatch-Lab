@@ -1,0 +1,6 @@
+﻿Estrategia;Threshold;Total_Homonimos;Falsos_Positivos;Taxa_Falsos_Positivos
+Baseline_Token_Set;87;50;50;100.0
+E01_Original;85;50;50;100.0
+E02_Complementar;85;50;50;100.0
+E03_Alternativo;82;50;50;100.0
+E04_Otimizado;72;50;50;100.0

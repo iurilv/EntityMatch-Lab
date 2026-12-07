@@ -1,0 +1,701 @@
+id;nome_a;nome_b;cenario;match_esperado
+1;vitor barros siqueira;siqueira barros vitor;inversao_palavras;1
+2;pedro miguel câmara carvalho;pedro miguel camara carvalho;acentuacao;1
+3;gabriel carvalho sá;juliana araújo da mota;nomes_distintos;0
+4;yan araújo novais;YAN  ARAÚJO  NOVAIS;capitalizacao_espacos;1
+5;davi luiz ferreira da costa;davi luiz ferreira da csota;transposicao;1
+6;aylla da mota da luz;aylla cecília correia cassiano;mesmo_primeiro_nome;0
+7;ryan moreira cavalcanti;liam farias novais;nomes_distintos;0
+8;evelyn da cunha souza;evelyn da cunha suoza;transposicao;1
+9;ana sophia silva dias;ana catarina sophia silva dias;nome_adicional;1
+10;théo silva cirino;theo silva cirino;acentuacao;1
+11;ravi azevedo santos;kevin albuquerque cunha;nomes_distintos;0
+12;isadora andrade gonçalves;isadora sales da costa;mesmo_primeiro_nome;0
+13;isabelly sá farias;lorena caldeira albuquerque;nomes_distintos;0
+14;nina fonseca araújo;melina nunes araújo;mesmo_sobrenome;0
+15;rael castro machado;rael andrade da rocha;mesmo_primeiro_nome;0
+16;ravi moreira jesus;esther marques jesus;mesmo_sobrenome;0
+17;pietro souza das neves;pietro viana farias;mesmo_primeiro_nome;0
+18;melina peixoto nascimento;melina peixoto nasicmento;transposicao;1
+19;stephany gonçalves moura;STEPHANY  GONÇALVES  MOURA;capitalizacao_espacos;1
+20;beatriz dias machado;yago da conceição machado;mesmo_sobrenome;0
+21;ana sophia campos da costa;ana laura camargo cirino;nomes_distintos;0
+22;stella fogaça vargas;oliver machado das vargas;mesmo_sobrenome;0
+23;paulo cirino da mota;alana machado mota;mesmo_sobrenome;0
+24;leandro garcia silva;leandro sousa gomes;nomes_distintos;0
+25;maria vitória teixeira moreira;maria araújo moraes;mesmo_primeiro_nome;0
+26;mirella marques freitas;dante pinto porto;nomes_distintos;0
+27;ana clara castro silva;ana c castro silva;abreviacao;1
+28;leandro castro cirino;leandro castro cirinu;substituicao;1
+29;francisco peixoto peixoto;aylla gomes albuquerque;nomes_distintos;0
+30;bruna vieira casa grande;bruna vieira casa garnde;transposicao;1
+31;bento guerra machado;ísis da cruz machado;mesmo_sobrenome;0
+32;vicente santos machado;vicente s machado;abreviacao;1
+33;luana montenegro araújo;luana m araújo;abreviacao;1
+34;caio porto gomes;caoi porto gomes;transposicao;1
+35;luiz otávio carvalho azevedo;azevedo carvalho otávio luiz;inversao_palavras;1
+36;erick rodrigues dias;erick r dias;abreviacao;1
+37;clarice cavalcante carvalho;zoe mendonça cirino;nomes_distintos;0
+38;murilo aparecida dias;dias aparecida murilo;inversao_palavras;1
+39;joão guilherme moura fonseca;fonseca moura guilherme joão;inversao_palavras;1
+40;emilly da paz barbosa;emilly da paz barbosqa;insercao;1
+41;laura freitas garcia;LAURA  FREITAS  GARCIA;capitalizacao_espacos;1
+42;josé souza vasconcelos;vitor gabriel siqueira vasconcelos;mesmo_sobrenome;0
+43;clarice da costa oliveira;clarice da costa olievira;transposicao;1
+44;maria julia cardoso sousa;maria silveira novais;mesmo_primeiro_nome;0
+45;pedro miguel sousa casa grande;pedro m stusa casa grande;multiplas_divergencias;1
+46;gustavo silva moreira;guotavo silva moreira;substituicao;1
+47;ana cecília câmara da rosa;ana cecilia camara da rosa;acentuacao;1
+48;juan borges silva;theo fogaça silva;mesmo_sobrenome;0
+49;mirella ramos cavalcanti;mirella ramosl cavalcanti;insercao;1
+50;ana júlia santos sampaio;bruno cunha sampaio;mesmo_sobrenome;0
+51;maria eduarda caldeira vieira;joão lucas campos vieira;mesmo_sobrenome;0
+52;emanuel da cunha costa;emanuel d cunha costa;abreviacao;1
+53;amanda ramos da rosa;amanda maria sophia ramos da rosa;nome_adicional;1
+54;murilo mendes dias;luiz gustavo gonçalves dias;nomes_distintos;0
+55;arthur gabriel fogaça viana;arthur gabriel fogaaç viana;transposicao;1
+56;benjamim fonseca novaes;benjamim f novaes;abreviacao;1
+57;bento monteiro pires;bento zoe monteiro pires;nome_adicional;1
+58;nicole correia souza;heloísa da rocha ramos;nomes_distintos;0
+59;helena montenegro machado;helena ísis montenegro machado;nome_adicional;1
+60;luísa leão da mata;uísa leão da mata;exclusao;1
+61;gabriel lopes ribeiro;gabriel ribeiro ribeiro;nomes_muito_semelhantes;0
+62;mirella melo monteiro;mirella mendonça monteiro;nomes_muito_semelhantes;0
+63;juan peixoto da luz;juan siqueira azevedo;mesmo_primeiro_nome;0
+64;yago macedo ribeiro;yago acedo ribeiro;exclusao;1
+65;lunna gomes fernandes;fernandes gomes lunna;inversao_palavras;1
+66;eloah moraes monteiro;eloah m monteiro;multiplas_divergencias;1
+67;yasmin melo da cunha;cunha da melo yasmin;inversao_palavras;1
+68;maria fernanda da luz campos;fernando castro campos;mesmo_sobrenome;0
+69;caroline campos lima;joão mendes barbosa;nomes_distintos;0
+70;lucas aragão gonçalves;ana laura silveira sampaio;nomes_distintos;0
+71;vitória ramos araújo;sabrina andrade barbosa;nomes_distintos;0
+72;julia alves da conceição;vitória ferreira conceição;mesmo_sobrenome;0
+73;antony farias abreu;fernanda sousa abreu;mesmo_sobrenome;0
+74;arthur gabriel da costa costela;ARTHUR  GABRIEL  DA  COSTA  COSTELA;capitalizacao_espacos;1
+75;carlos eduardo rocha barros;calos eduardo rocha barros;exclusao;1
+76;maysa freitas moreira;moreira freitas maysa;inversao_palavras;1
+77;gael henrique da conceição carvalho;gael clara souza macedo;mesmo_primeiro_nome;0
+78;emanuella camargo nunes;murilo pastor nogueira;nomes_distintos;0
+79;antony sampaio cavalcante;enzo monteiro lopes;nomes_distintos;0
+80;lorena carvalho da luz;lorena emanuelly carvalho da luz;nome_adicional;1
+81;thales da rosa andrade;manuella da luz ferreira;nomes_distintos;0
+82;luiz miguel rodrigues vargas;ísis alves siqueira;nomes_distintos;0
+83;diogo almeida pastor;davi luiz albuquerque da luz;nomes_distintos;0
+84;gabrielly garcia novaes;maria laura araújo porto;nomes_distintos;0
+85;thomas da rocha duarte;thomas da roca duarte;exclusao;1
+86;kaique farias barros;kaique fartias barros;insercao;1
+87;lucca carvalho da mata;ana julia da mata monteiro;nomes_distintos;0
+88;valentina carvalho rezende;VALENTINA  CARVALHO  REZENDE;capitalizacao_espacos;1
+89;alexia vasconcelos garcia;alexia vwsconcelos garcia;substituicao;1
+90;lara cirino rios;lara cirino rois;transposicao;1
+91;théo cunha cassiano;htéo cunha cassiano;transposicao;1
+92;enzo gabriel das neves novais;enzo gabrirl das neves novais;substituicao;1
+93;ana sophia peixoto gomes;heloísa pastor camargo;nomes_distintos;0
+94;enrico freitas câmara;enrcio freitas câmara;transposicao;1
+95;ana carolina da cruz silva;diogo barros da mata;nomes_distintos;0
+96;olívia carvalho duarte;olivia carvalho duarte;acentuacao;1
+97;heitor da cruz lopes;heitor da cruz lpes;exclusao;1
+98;josé pedro da costa da rocha;vicente dias rocha;mesmo_sobrenome;0
+99;igor da conceição sousa;nicole abreu sousa;mesmo_sobrenome;0
+100;valentim souza sales;valentim da paz alves;mesmo_primeiro_nome;0
+101;luan nunes da costa;heloisa rocha nogueira;nomes_distintos;0
+102;luiz otávio vargas cardoso;luiz o vargas cardoso;abreviacao;1
+103;augusto casa grande pastor;joão miguel vasconcelos pastor;mesmo_sobrenome;0
+104;josué vargas machado;josué montenegro machado;nomes_muito_semelhantes;0
+105;brayan novais novaes;brayan pereira novaes;nomes_muito_semelhantes;0
+106;fernando câmara machado;fernando câmaha machado;substituicao;1
+107;joão gabriel barbosa machado;joão g barbosa machado;abreviacao;1
+108;augusto gonçalves da cunha;augusto goncalves da cunha;acentuacao;1
+109;lucca barbosa moraes;lucca barbosa mraes;exclusao;1
+110;bryan lopes almeida;bryan lopes almida;exclusao;1
+111;luiz felipe peixoto albuquerque;luiz da cunha pereira;mesmo_primeiro_nome;0
+112;mathias vasconcelos ferreira;mathias vasconcelos fereira;exclusao;1
+113;bruna lopes rezende;joão gabriel da rosa duarte;nomes_distintos;0
+114;marcelo machado aparecida;marcelo macedo martins;mesmo_primeiro_nome;0
+115;murilo vieira carvalho;murilo v carvalho;abreviacao;1
+116;asafe gomes melo;asafe gomse melo;transposicao;1
+117;gabrielly da conceição da cruz;GABRIELLY  DA  CONCEIÇÃO  DA  CRUZ;capitalizacao_espacos;1
+118;josué da paz barros;josué da paz barvos;substituicao;1
+119;josé pedro nunes mendonça;caroline rodrigues teixeira;nomes_distintos;0
+120;joão pedro sá silva;isabella barbosa da rosa;nomes_distintos;0
+121;ana lívia sales campos;ana livia sales campos;acentuacao;1
+122;bianca nunes brito;sarah aparecida da conceição;nomes_distintos;0
+123;thales ribeiro da costa;vitor nascimento costa;mesmo_sobrenome;0
+124;enzo gabriel caldeira vargas;theo ribeiro rios;nomes_distintos;0
+125;helena aragão castro;helena câmara ramos;mesmo_primeiro_nome;0
+126;isaac monteiro souza;isaac jesus souza;nomes_muito_semelhantes;0
+127;marcos vinicius cavalcante guerra;marcos siqueira cavalcante guerra;nomes_muito_semelhantes;0
+128;ian moura moraes;ian moura moras;exclusao;1
+129;lunna martins vargas;lunna martics vargas;substituicao;1
+130;ian ferreira lopes;ian frreira lopes;exclusao;1
+131;maria isis machado pimenta;maria isis machado pimneta;transposicao;1
+132;joão guilherme cassiano barbosa;joão guilherme cassiano bafbosa;substituicao;1
+133;matteo marques caldeira;joão gabriel da rosa abreu;nomes_distintos;0
+134;lara da rocha camargo;lara da rcha camargo;exclusao;1
+135;yasmin lima nascimento;YASMIN  LIMA  NASCIMENTO;capitalizacao_espacos;1
+136;clarice aragão aragão;clarice alexia aragão aragão;nome_adicional;1
+137;marcela andrade araújo;marcela landrade araújo;insercao;1
+138;caroline silva barros;cartoline silva barros;insercao;1
+139;manuela da conceição nascimento;manuewa da conceição nascimento;substituicao;1
+140;cauê cassiano carvalho;cauê nunes carvalho;nomes_muito_semelhantes;0
+141;ravi lucca aragão brito;ravi lucca aragao brito;acentuacao;1
+142;mariane costa campos;mariane c campos;abreviacao;1
+143;esther rodrigues pires;enzo gabriel pacheco pires;mesmo_sobrenome;0
+144;nina barbosa silveira;nina da conceição silveira;nomes_muito_semelhantes;0
+145;maria isis aragão porto;maria melo correia;mesmo_primeiro_nome;0
+146;ravy machado sá;ravy machado sa;acentuacao;1
+147;laís mendonça pereira;laís mendonça pereia;exclusao;1
+148;calebe rezende farias;farias rezende calebe;inversao_palavras;1
+149;joão miguel nunes correia;marina nogueira das correia;mesmo_sobrenome;0
+150;hadassa novais montenegro;maya jesus rodrigues;nomes_distintos;0
+151;diogo machado martins;diogo m martins;abreviacao;1
+152;brayan sá ramos;ramos sá brayan;inversao_palavras;1
+153;elisa das neves da luz;nlisa d neves da luz;multiplas_divergencias;1
+154;emilly castro da cunha;gustavo oliveira cunha;mesmo_sobrenome;0
+155;thales silveira pires;maya peixoto pimenta;nomes_distintos;0
+156;eduarda câmara rios;luiz fernando garcia das rios;mesmo_sobrenome;0
+157;maria luísa freitas novaes;maria lupsa freitas novaes;substituicao;1
+158;cauê viana vieira;rhavi monteiro gomes;nomes_distintos;0
+159;amanda rodrigues ferreira;amanda cavalcanti ferreira;nomes_muito_semelhantes;0
+160;nathan carvalho vasconcelos;henrique cassiano vasconcelos;mesmo_sobrenome;0
+161;matteo farias da conceição;gabrielly nunes da cruz;nomes_distintos;0
+162;ana vitória vieira carvalho;thales da mota ramos;nomes_distintos;0
+163;vinícius costela da cruz;vinícius luiz ferreira da cunha;mesmo_primeiro_nome;0
+164;luiza guerra souza;souza guerra luiza;inversao_palavras;1
+165;emilly da rosa carvalho;giovanna vasconcelos sá;nomes_distintos;0
+166;gabrielly martins nascimento;gabrielly m nascimento;multiplas_divergencias;1
+167;juan nunes pastor;juan caldeira nunes;mesmo_primeiro_nome;0
+168;marina martins sá;marinao martins sá;insercao;1
+169;sofia correia almeida;sofia da cruz almeida;nomes_muito_semelhantes;0
+170;eloá novaes da paz;eloá diogo novaes da paz;nome_adicional;1
+171;evelyn leão sampaio;evelyn leao sampaio;acentuacao;1
+172;levi sá pinto;lvi sá pinto;exclusao;1
+173;mateus silva fernandes;mateus aparecida fernandes;nomes_muito_semelhantes;0
+174;isis fonseca aparecida;isis isadora fonseca aparecida;nome_adicional;1
+175;bento farias lima;yago moura lima;mesmo_sobrenome;0
+176;bruna azevedo farias;bruna azevedo farvias;insercao;1
+177;luara da mota porto;porto mota da luara;inversao_palavras;1
+178;vitor gabriel duarte da paz;bárbara novaes oliveira;nomes_distintos;0
+179;rafael novaes araújo;rafael moreira leão;mesmo_primeiro_nome;0
+180;evelyn sales casa grande;nina gomes leão;nomes_distintos;0
+181;maria júlia andrade cavalcanti;maria guerra casa grande;mesmo_primeiro_nome;0
+182;ana lívia duarte borges;maria alice albuquerque borges;mesmo_sobrenome;0
+183;emanuella freitas da paz;emanueilla freitas da paz;insercao;1
+184;theo da mota gonçalves;theo carvalho mota gonçalves;nomes_muito_semelhantes;0
+185;maria luiza da cruz sampaio;maria l da cruz sumpaio;multiplas_divergencias;1
+186;ana carolina costela sá;ana machado costela sá;nomes_muito_semelhantes;0
+187;asafe dias da luz;asafe henrique barbosa fernandes;mesmo_primeiro_nome;0
+188;bianca gomes sá;joão lucas vieira sales;nomes_distintos;0
+189;maria isis macedo pires;vmaria isis macedo pires;insercao;1
+190;murilo da rocha nunes;ana júlia sousa nunes;mesmo_sobrenome;0
+191;emanuel montenegro souza;cecilia aragão brito;nomes_distintos;0
+192;josé miguel siqueira câmara;JOSÉ  MIGUEL  SIQUEIRA  CÂMARA;capitalizacao_espacos;1
+193;luiz gustavo da costa pastor;anna liz sousa pastor;mesmo_sobrenome;0
+194;valentim barbosa almeida;davi lucca costa almeida;mesmo_sobrenome;0
+195;olivia almeida vasconcelos;olivia melo cardoso;mesmo_primeiro_nome;0
+196;bianca ramos barros;bianca r barnos;multiplas_divergencias;1
+197;joão vitor da cunha costa;joão vitor da cunha codsta;insercao;1
+198;joão guilherme leão caldeira;joão campos leão caldeira;nomes_muito_semelhantes;0
+199;cauê fonseca abreu;cauê borges da rocha;mesmo_primeiro_nome;0
+200;rhavi das neves viana;rhkvi das neves viana;substituicao;1
+201;enzo gabriel pacheco brito;mirella carvalho brito;mesmo_sobrenome;0
+202;ryan da cunha costela;ryan d cunhs costela;multiplas_divergencias;1
+203;lucas monteiro carvalho;lucas pimenta carvalho;nomes_muito_semelhantes;0
+204;ana liz aparecida câmara;aa liz aparecida câmara;exclusao;1
+205;olivia aragão rocha;ana clara da luz rocha;mesmo_sobrenome;0
+206;sophie pinto aragão;sophie rezende aragão;nomes_muito_semelhantes;0
+207;melissa aparecida aparecida;melissa breno aparecida aparecida;nome_adicional;1
+208;marcela da mota costela;marcela castro mota costela;nomes_muito_semelhantes;0
+209;anthony barros almeida;anthony barros almedia;transposicao;1
+210;gael barros rios;gael nogueira jesus;mesmo_primeiro_nome;0
+211;henrique mendes azevedo;henrique da mota porto;mesmo_primeiro_nome;0
+212;antônio da luz rezende;antonio da luz rezende;acentuacao;1
+213;manuela cavalcanti cavalcante;manuela correia cardoso;mesmo_primeiro_nome;0
+214;jade almeida duarte;jade ameida duarte;exclusao;1
+215;maria julia sampaio carvalho;maria jluia sampaio carvalho;transposicao;1
+216;liz oliveira guerra;liz oiveira guerra;exclusao;1
+217;renan vieira monteiro;renan v monteiro;abreviacao;1
+218;luiz fernando pires rocha;luiz f pirvs rocha;multiplas_divergencias;1
+219;luigi garcia castro;luigi novaes borges;mesmo_primeiro_nome;0
+220;agatha da cruz camargo;agatha d cruz camargo;abreviacao;1
+221;maria clara nunes da cruz;rael da rosa rodrigues;nomes_distintos;0
+222;anna liz pimenta câmara;gustavo henrique monteiro casa câmara;mesmo_sobrenome;0
+223;maria luiza costa brito;maria costela cavalcante;mesmo_primeiro_nome;0
+224;beatriz ribeiro da rocha;rocha da ribeiro beatriz;inversao_palavras;1
+225;henry da paz rocha;henry d paz rocha;exclusao;1
+226;joão vitor aragão rios;joão sá aragão rios;nomes_muito_semelhantes;0
+227;henry gabriel da costa monteiro;diego moura albuquerque;nomes_distintos;0
+228;ian da luz rios;mariana moura porto;nomes_distintos;0
+229;rebeca moreira viana;valentim cavalcante viana;mesmo_sobrenome;0
+230;mateus teixeira castro;mateus melina teixeira castro;nome_adicional;1
+231;maria vitória ferreira nunes;milena duarte nunes;mesmo_sobrenome;0
+232;letícia cavalcante sales;sales cavalcante letícia;inversao_palavras;1
+233;joão gabriel castro siqueira;luiza vieira siqueira;mesmo_sobrenome;0
+234;melissa campos rodrigues;melissa jesus rodrigues;nomes_muito_semelhantes;0
+235;miguel machado pastor;liz gomes abreu;nomes_distintos;0
+236;matteo siqueira nogueira;samuel cassiano nogueira;mesmo_sobrenome;0
+237;lívia teixeira barbosa;barbosa teixeira lívia;inversao_palavras;1
+238;ian almeida fernandes;henrique rocha cavalcante;nomes_distintos;0
+239;ana cecília pimenta pastor;enzo gabriel rocha carvalho;nomes_distintos;0
+240;levi macedo leão;levi maria sophia macedo leão;nome_adicional;1
+241;felipe correia macedo;felipe jesus sousa;mesmo_primeiro_nome;0
+242;liam alves casa grande;grande casa alves liam;inversao_palavras;1
+243;henry gabriel oliveira camargo;vitor gabriel vasconcelos nogueira;nomes_distintos;0
+244;melina moreira gomes;melina m gomes;abreviacao;1
+245;sofia carvalho gomes;sofia c oomes;multiplas_divergencias;1
+246;lucas silveira macedo;lucas silvepra macedo;substituicao;1
+247;carlos eduardo souza melo;carlos gabriel freitas almeida;mesmo_primeiro_nome;0
+248;pietra ferreira cardoso;pietra f cardoso;abreviacao;1
+249;maria cecília azevedo camargo;maria eccília azevedo camargo;transposicao;1
+250;gael teixeira ribeiro;gael fogaça ribeiro;nomes_muito_semelhantes;0
+251;dom cavalcanti vargas;dom cavalcanti hvargas;insercao;1
+252;manuella freitas borges;mhnuella f borges;multiplas_divergencias;1
+253;murilo vasconcelos da luz;murilo santos da luz;nomes_muito_semelhantes;0
+254;olívia novais caldeira;olívia antonella novais caldeira;nome_adicional;1
+255;joão guilherme jesus pereira;joão novaes jesus pereira;nomes_muito_semelhantes;0
+256;bella cardoso rios;bella cardoso rlos;substituicao;1
+257;lunna nogueira cunha;laís caldeira sousa;nomes_distintos;0
+258;evelyn novais ramos;evelyn da rosa rodrigues;mesmo_primeiro_nome;0
+259;maria clara ferreira cassiano;MARIA  CLARA  FERREIRA  CASSIANO;capitalizacao_espacos;1
+260;carlos eduardo da rocha gomes;carlos larissa eduardo da rocha gomes;nome_adicional;1
+261;milena nogueira sales;milena teixeira sales;nomes_muito_semelhantes;0
+262;emanuelly fonseca gomes;gomes fonseca emanuelly;inversao_palavras;1
+263;heloísa vargas nunes;benício cirino nunes;mesmo_sobrenome;0
+264;cauã vieira pires;cauã vieira pirezs;insercao;1
+265;guilherme farias costela;guilherme jesus sampaio;mesmo_primeiro_nome;0
+266;antony da rosa leão;antony da mata rosa leão;nomes_muito_semelhantes;0
+267;luara rodrigues carvalho;luara sá carvalho;nomes_muito_semelhantes;0
+268;mariah rezende dias;luiz fernando santos dias;mesmo_sobrenome;0
+269;pietra oliveira rocha;pietra campos sá;mesmo_primeiro_nome;0
+270;miguel pereira moraes;miguel isadora pereira moraes;nome_adicional;1
+271;bryan siqueira fogaça;fogaça siqueira bryan;inversao_palavras;1
+272;maria clara barbosa dias;maria clara barbosa dis;exclusao;1
+273;enrico rezende rezende;benício borges guerra;nomes_distintos;0
+274;ana da rocha oliveira;vitor moraes rocha;nomes_distintos;0
+275;isabela farias pinto;gabrielly farias macedo;nomes_distintos;0
+276;joão pedro martins araújo;joão x martins araújo;multiplas_divergencias;1
+277;vitor hugo cirino alves;antonella peixoto alves;mesmo_sobrenome;0
+278;maria luísa farias da costa;maria borges farias da costa;nomes_muito_semelhantes;0
+279;elisa vargas pacheco;ravi lucca castro pacheco;mesmo_sobrenome;0
+280;emilly martins novaes;emilly m novaes;abreviacao;1
+281;enzo nunes alves;pedro lucas da rocha andrade;nomes_distintos;0
+282;benício cavalcanti dias;arthur gabriel costela pastor;nomes_distintos;0
+283;benjamim sousa cirino;benjamim s cirino;abreviacao;1
+284;joão cunha siqueira;joão cavalcante siqueira;nomes_muito_semelhantes;0
+285;thales rodrigues sá;thales rodrigues sa;acentuacao;1
+286;olívia martins monteiro;olívia ana liz martins monteiro;nome_adicional;1
+287;cauê fogaça albuquerque;maria vitória carvalho correia;nomes_distintos;0
+288;rafael silveira aragão;rafael silveira aragao;acentuacao;1
+289;davi lucca das neves sampaio;luiza siqueira da costa;nomes_distintos;0
+290;maria mendonça duarte;andré vasconcelos siqueira;nomes_distintos;0
+291;lucas gabriel porto borges;lucas machado albuquerque;mesmo_primeiro_nome;0
+292;luiz felipe siqueira cardoso;luiz peixoto siqueira cardoso;nomes_muito_semelhantes;0
+293;rhavi da cruz aragão;rhavi da cruz aragao;acentuacao;1
+294;isabella dias rezende;rezende dias isabella;inversao_palavras;1
+295;ravi lucca nogueira cunha;RAVI  LUCCA  NOGUEIRA  CUNHA;capitalizacao_espacos;1
+296;maria cecília andrade da rocha;rocha da andrade cecília maria;inversao_palavras;1
+297;clara siqueira ramos;clara siiqueira ramos;insercao;1
+298;joão miguel ferreira das neves;joão miguevl ferreira das neves;insercao;1
+299;maria eduarda santos costela;luna da rocha sales;nomes_distintos;0
+300;joão guilherme da cunha aragão;boão guilherme da cunha aragão;substituicao;1
+301;nathan cardoso fernandes;luiz gustavo duarte fernandes;mesmo_sobrenome;0
+302;sara borges ramos;sara boxges ramos;substituicao;1
+303;asafe aragão sales;asafe garcia sales;nomes_muito_semelhantes;0
+304;allana nascimento albuquerque;allana henrique nascimento albuquerque;nome_adicional;1
+305;ana lima abreu;ana lima bareu;transposicao;1
+306;camila novais fonseca;camila joão pedro novais fonseca;nome_adicional;1
+307;stella rodrigues melo;stella melo da rosa;mesmo_primeiro_nome;0
+308;bryan alves barros;bryan caleb alves barros;nome_adicional;1
+309;melissa cassiano ferreira;benicio mendes caldeira;nomes_distintos;0
+310;sofia câmara porto;sofia camara porto;acentuacao;1
+311;ana barros melo;ana das neves viana;mesmo_primeiro_nome;0
+312;francisco siqueira marques;elisa azevedo vieira;nomes_distintos;0
+313;maria vitória correia câmara;maria vitória worreia câmara;substituicao;1
+314;isabel barbosa pastor;davi lopes pastor;mesmo_sobrenome;0
+315;júlia aparecida nunes;júlia a nunas;multiplas_divergencias;1
+316;yan câmara nascimento;alícia cavalcante vasconcelos;nomes_distintos;0
+317;larissa cavalcante jesus;larissa garcia ferreira;mesmo_primeiro_nome;0
+318;diogo das neves martins;diyogo das neves martins;insercao;1
+319;yan cardoso pires;yan c pires;abreviacao;1
+320;fernanda cirino sá;feenanda c sá;multiplas_divergencias;1
+321;pedro sá moraes;pedro á moraes;exclusao;1
+322;raul gomes borges;gustavo caldeira dias;nomes_distintos;0
+323;ana laura machado pereira;pereira machado laura ana;inversao_palavras;1
+324;natália vargas nogueira;natália vamgas nogueira;substituicao;1
+325;joão felipe ramos rocha;joão pedro azevedo moura;nomes_distintos;0
+326;aurora da costa da rosa;AURORA  DA  COSTA  DA  ROSA;capitalizacao_espacos;1
+327;stephany melo da costa;stepiany m da costa;multiplas_divergencias;1
+328;sara da cruz pires;yasmin vieira pires;mesmo_sobrenome;0
+329;hellena jesus vasconcelos;hwellena jesus vasconcelos;insercao;1
+330;milena pastor das neves;milena da rosa das neves;nomes_muito_semelhantes;0
+331;daniela cavalcante ramos;caio nunes ramos;nomes_distintos;0
+332;rodrigo correia pinto;sara da cunha fogaça;nomes_distintos;0
+333;helena da paz da cunha;helena da pazc da cunha;insercao;1
+334;francisco guerra moraes;agatha sales freitas;nomes_distintos;0
+335;mariana da paz carvalho;marcelo dias machado;nomes_distintos;0
+336;rael sales ferreira;rael gomes ferreira;nomes_muito_semelhantes;0
+337;josué novaes da cunha;josué costela da cunha;nomes_muito_semelhantes;0
+338;anna liz fonseca caldeira;fernando abreu das neves;nomes_distintos;0
+339;brayan pacheco santos;brayan fernandes silveira;mesmo_primeiro_nome;0
+340;alícia santos costela;alicia santos costela;acentuacao;1
+341;alexia camargo viana;alexia pereira viana;nomes_muito_semelhantes;0
+342;cecilia santos azevedo;cecilia s azevedo;abreviacao;1
+343;josué fonseca silva;josué da cunha silva;nomes_muito_semelhantes;0
+344;lorenzo costa pereira;lorenze costa pereira;substituicao;1
+345;eloá borges lopes;eloá borges lope;exclusao;1
+346;leandro cavalcante ribeiro;leandro bárbara cavalcante ribeiro;nome_adicional;1
+347;ana beatriz cardoso cavalcanti;alexandre sampaio cavalcanti;mesmo_sobrenome;0
+348;bianca souza barbosa;renan ferreira barbosa;mesmo_sobrenome;0
+349;isaac souza sá;isaac s sá;multiplas_divergencias;1
+350;ana lívia silveira duarte;ana lívia silveira darte;exclusao;1
+351;joão guilherme abreu novaes;joao guilherme abreu novaes;acentuacao;1
+352;ana carolina leão barros;igor siqueira casa grande;nomes_distintos;0
+353;luna macedo moura;luna macedo mourda;insercao;1
+354;davi miguel vieira vieira;julia rocha monteiro;nomes_distintos;0
+355;maria eduarda aragão cavalcante;luana silveira cavalcante;mesmo_sobrenome;0
+356;lívia ferreira machado;machado ferreira lívia;inversao_palavras;1
+357;ana júlia vieira da mota;ana júmlia vieira da mota;insercao;1
+358;aurora da cruz teixeira;isabel mendonça casa grande;nomes_distintos;0
+359;gabrielly nascimento santos;gabriely nascimento santos;exclusao;1
+360;diogo aparecida lima;DIOGO  APARECIDA  LIMA;capitalizacao_espacos;1
+361;ayla santos câmara;ayla s câmara;abreviacao;1
+362;aurora vasconcelos da paz;aurora v da paz;multiplas_divergencias;1
+363;marcelo porto ribeiro;luana gonçalves alves;nomes_distintos;0
+364;helena cassiano novais;helena castro novais;nomes_muito_semelhantes;0
+365;brenda pires cavalcanti;brenda abreu cavalcanti;nomes_muito_semelhantes;0
+366;francisco montenegro ramos;francisco lucca montenegro ramos;nome_adicional;1
+367;davi luiz da costa vasconcelos;vasconcelos costa da luiz davi;inversao_palavras;1
+368;sara andrade ribeiro;sara andrade ribeira;substituicao;1
+369;carolina fonseca aragão;carolina novais aragão;nomes_muito_semelhantes;0
+370;maria flor brito silveira;maria f brito silveirn;multiplas_divergencias;1
+371;danilo barbosa rios;rios barbosa danilo;inversao_palavras;1
+372;benício pereira cassiano;cassiano pereira benício;inversao_palavras;1
+373;ravi lucca lima rezende;fernando santos brito;nomes_distintos;0
+374;isaac da luz vasconcelos;isaac d luz vasconcelos;abreviacao;1
+375;olivia jesus caldeira;benjamim borges fogaça;nomes_distintos;0
+376;ryan duarte garcia;alana viana gonçalves;nomes_distintos;0
+377;maitê cavalcanti melo;maitê ferreira castro;mesmo_primeiro_nome;0
+378;júlia leão novais;júlca l novais;multiplas_divergencias;1
+379;luigi farias fogaça;luigi siqueira fogaça;nomes_muito_semelhantes;0
+380;maysa alves garcia;letícia cavalcanti garcia;mesmo_sobrenome;0
+381;maria isis correia freitas;maria isis correia wreitas;substituicao;1
+382;nathan aparecida vieira;vieira aparecida nathan;inversao_palavras;1
+383;esther da luz pacheco;esther beatriz martins campos;mesmo_primeiro_nome;0
+384;pedro henrique mendes costela;pedro h meades costela;multiplas_divergencias;1
+385;breno cavalcanti leão;breno cavalcanti leao;acentuacao;1
+386;levi macedo marques;alexandre lima costa;nomes_distintos;0
+387;alice sá souza;alice sá youza;substituicao;1
+388;ana jesus gomes;enzo gabriel silveira novais;nomes_distintos;0
+389;cecília fogaça marques;luiz felipe rocha santos;nomes_distintos;0
+390;ana cecília martins rocha;ANA  CECÍLIA  MARTINS  ROCHA;capitalizacao_espacos;1
+391;clarice nogueira fernandes;clarice nogueira fernandse;transposicao;1
+392;aurora da mata siqueira;aurora pereira ramos;mesmo_primeiro_nome;0
+393;natália da rosa cavalcante;natália miguel da rocha brito;mesmo_primeiro_nome;0
+394;bryan lima barros;bryan costa pires;mesmo_primeiro_nome;0
+395;henry gabriel andrade ribeiro;HENRY  GABRIEL  ANDRADE  RIBEIRO;capitalizacao_espacos;1
+396;andré sá almeida;ANDRÉ  SÁ  ALMEIDA;capitalizacao_espacos;1
+397;luana pacheco mendes;luana sales mendes;nomes_muito_semelhantes;0
+398;julia da rocha castro;julia costela rocha castro;nomes_muito_semelhantes;0
+399;bernardo pimenta pinto;samuel ramos da pinto;mesmo_sobrenome;0
+400;anthony gabriel costela da rosa;anthony gabrel costela da rosa;exclusao;1
+401;davi luiz moura nogueira;davi luiz moura nogeuira;transposicao;1
+402;maria cecília casa grande dias;maria mendonça casa grande dias;nomes_muito_semelhantes;0
+403;jade fonseca moraes;moraes fonseca jade;inversao_palavras;1
+404;luiza da conceição barbosa;carolina pereira vargas;nomes_distintos;0
+405;sophie costa siqueira;sophie sá siqueira;nomes_muito_semelhantes;0
+406;pietro rios fernandes;pietro sampaio fernandes;nomes_muito_semelhantes;0
+407;caio guerra macedo;CAIO  GUERRA  MACEDO;capitalizacao_espacos;1
+408;paulo pires souza;kevin jesus pimenta;nomes_distintos;0
+409;letícia martins da conceição;jade pires cirino;nomes_distintos;0
+410;caroline nogueira fogaça;caroline nogueira fogaca;acentuacao;1
+411;raquel pinto gonçalves;raquel abreu moraes;mesmo_primeiro_nome;0
+412;cecília novais vieira;cecilia novais vieira;acentuacao;1
+413;maria fernanda sampaio mendes;maria fernanda sampaoi mendes;transposicao;1
+414;cecilia moreira da paz;cecilia m da paz;abreviacao;1
+415;ana júlia moraes novais;ana marques moraes novais;nomes_muito_semelhantes;0
+416;bárbara vieira da rosa;bárbara lívia da mota mendonça;mesmo_primeiro_nome;0
+417;danilo da cruz andrade;danilo alice aragão fonseca;mesmo_primeiro_nome;0
+418;alana pinto rodrigues;alana isaac pinto rodrigues;nome_adicional;1
+419;camila rocha peixoto;camila rocha apeixoto;insercao;1
+420;manuella da cruz casa grande;manuella gael da cruz casa grande;nome_adicional;1
+421;sophie gonçalves cunha;liz cunha monteiro;nomes_distintos;0
+422;pedro aparecida araújo;isabella montenegro da paz;nomes_distintos;0
+423;paulo costela da mota;davi lucas oliveira caldeira;nomes_distintos;0
+424;lívia fonseca teixeira;vitor hugo caldeira cardoso;nomes_distintos;0
+425;joão rezende da rosa;liam da mota borges;nomes_distintos;0
+426;aurora caldeira barros;barros caldeira aurora;inversao_palavras;1
+427;clara santos pimenta;liz cavalcante pimenta;nomes_distintos;0
+428;joão peixoto garcia;joão peoxoto garcia;substituicao;1
+429;ana novaes moreira;ana aparecida moreira;nomes_muito_semelhantes;0
+430;josé sampaio cardoso;theo casa grande silva;nomes_distintos;0
+431;fernanda ramos vieira;fernanda rwmos vieira;substituicao;1
+432;stella cirino fonseca;aylla costa marques;nomes_distintos;0
+433;brenda carvalho aparecida;brenda cavralho aparecida;transposicao;1
+434;ana liz caldeira costela;sofia da costa costela;mesmo_sobrenome;0
+435;cauã da mata garcia;zauã d mata garcia;multiplas_divergencias;1
+436;luiz fernando mendonça andrade;fernando araújo da andrade;mesmo_sobrenome;0
+437;maria alice nunes araújo;maria alice nunes araujo;acentuacao;1
+438;bruno da cruz santos;bruno da cnruz santos;insercao;1
+439;vinícius gomes rezende;vinícius vitória oliveira pereira;mesmo_primeiro_nome;0
+440;lorenzo da mata machado;lorenzo da mata machaho;substituicao;1
+441;pedro miguel machado freitas;heloísa martins vargas;nomes_distintos;0
+442;allana lima albuquerque;allana garcia albuquerque;nomes_muito_semelhantes;0
+443;agatha barros das neves;emanuel moraes costela;nomes_distintos;0
+444;liam azevedo das neves;liam guerra carvalho;mesmo_primeiro_nome;0
+445;maria luiza pacheco guerra;sophie montenegro sales;nomes_distintos;0
+446;joão lucas porto da rosa;rodrigo da cunha ribeiro;nomes_distintos;0
+447;josué pastor siqueira;hadassa ferreira lima;nomes_distintos;0
+448;larissa porto vieira;larissa potro vieira;transposicao;1
+449;melina novaes rezende;bárbara da cunha teixeira;nomes_distintos;0
+450;juan da costa caldeira;juan zda costa caldeira;insercao;1
+451;bento vasconcelos da mota;danilo melo mota;mesmo_sobrenome;0
+452;francisco freitas fernandes;francisco guerra fernandes;nomes_muito_semelhantes;0
+453;juliana albuquerque almeida;sofia silveira da mota;nomes_distintos;0
+454;ana luiza moraes gonçalves;gonçalves moraes luiza ana;inversao_palavras;1
+455;lorena cavalcanti caldeira;gael moura cassiano;nomes_distintos;0
+456;mateus da paz fogaça;fogaça paz da mateus;inversao_palavras;1
+457;joaquim aragão da costa;joauqim aragão da costa;transposicao;1
+458;isaque abreu monteiro;isaque breu monteiro;exclusao;1
+459;yago campos freitas;freitas campos yago;inversao_palavras;1
+460;josé miguel brito gonçalves;josé evelyn miguel brito gonçalves;nome_adicional;1
+461;bernardo machado peixoto;BERNARDO  MACHADO  PEIXOTO;capitalizacao_espacos;1
+462;zoe garcia brito;zoe luiza viana oliveira;mesmo_primeiro_nome;0
+463;joão guilherme sampaio albuquerque;luan monteiro albuquerque;mesmo_sobrenome;0
+464;ana júlia pimenta nascimento;ana j pimenta nascimento;abreviacao;1
+465;enzo gabriel aragão cassiano;nzo gabriel aragão cassiano;exclusao;1
+466;henry oliveira rios;henry vasconcelos rios;nomes_muito_semelhantes;0
+467;luiz felipe pereira cassiano;luiz felipe bpereira cassiano;insercao;1
+468;erick gomes novais;erick novaes duarte;mesmo_primeiro_nome;0
+469;rael rocha costela;rael gabriel rezende jesus;mesmo_primeiro_nome;0
+470;maria júlia silva ribeiro;maria camargo silva ribeiro;nomes_muito_semelhantes;0
+471;ana carolina viana brito;ana carolina viana briso;substituicao;1
+472;aurora da costa farias;aurora câmara costa farias;nomes_muito_semelhantes;0
+473;henrique silveira abreu;henrique gomes macedo;mesmo_primeiro_nome;0
+474;gustavo henrique vargas pacheco;gustavo hernique vargas pacheco;transposicao;1
+475;pedro miguel rodrigues nascimento;pedro laura rios fogaça;mesmo_primeiro_nome;0
+476;julia cassiano da rosa;julia c da rosa;multiplas_divergencias;1
+477;evelyn da costa gomes;evelyn da costa goems;transposicao;1
+478;joão vitor azevedo cavalcante;luara da mota leão;nomes_distintos;0
+479;fernando pimenta peixoto;fernando pimventa peixoto;insercao;1
+480;manuella mendonça da conceição;eduarda novaes garcia;nomes_distintos;0
+481;joão pedro ribeiro moreira;JOÃO  PEDRO  RIBEIRO  MOREIRA;capitalizacao_espacos;1
+482;isabela das neves souza;isabea das neves souza;exclusao;1
+483;calebe ferreira ramos;calebe f camos;multiplas_divergencias;1
+484;davi vasconcelos câmara;josé pedro costa câmara;mesmo_sobrenome;0
+485;pietra teixeira da costa;pietra peixoto guerra;mesmo_primeiro_nome;0
+486;maria fernanda costela fernandes;maria joão pedro fernanda costela fernandes;nome_adicional;1
+487;gael aragão gonçalves;gael mendonça cassiano;mesmo_primeiro_nome;0
+488;emanuelly nogueira sá;bryan teixeira silveira;nomes_distintos;0
+489;marcelo monteiro sales;sales monteiro marcelo;inversao_palavras;1
+490;valentina da luz ribeiro;valentina da rosa da costa;mesmo_primeiro_nome;0
+491;aurora montenegro gomes;aurora teixeira gomes;nomes_muito_semelhantes;0
+492;mirella marques da costa;mirella pedro marques da costa;nome_adicional;1
+493;josé pedro pimenta borges;josé p pimenta borges;abreviacao;1
+494;ana cecília nunes pereira;ana cecilia nunes pereira;acentuacao;1
+495;ana sousa sales;mariane oliveira viana;nomes_distintos;0
+496;ágatha siqueira pereira;ágatha siqueira pereiar;transposicao;1
+497;letícia novais monteiro;letícia i monteiro;multiplas_divergencias;1
+498;leandro silva lima;gabriela barbosa machado;nomes_distintos;0
+499;calebe da cruz sousa;CALEBE  DA  CRUZ  SOUSA;capitalizacao_espacos;1
+500;antonella oliveira peixoto;ANTONELLA  OLIVEIRA  PEIXOTO;capitalizacao_espacos;1
+501;vinícius rezende costela;vinícius lara rezende costela;nome_adicional;1
+502;ana clara mendes viana;eduardo fonseca da cunha;nomes_distintos;0
+503;miguel da mota freitas;miguel fernanda montenegro gonçalves;mesmo_primeiro_nome;0
+504;rebeca pimenta castro;rebeca pimensta castro;insercao;1
+505;enzo gabriel moura fonseca;enzo gabriel moura fonesca;transposicao;1
+506;kevin macedo azevedo;kevin mhacedo azevedo;insercao;1
+507;mariane araújo casa grande;alana borges grande;mesmo_sobrenome;0
+508;enzo porto nascimento;stephany pimenta cassiano;nomes_distintos;0
+509;manuela garcia garcia;MANUELA  GARCIA  GARCIA;capitalizacao_espacos;1
+510;raquel mendes ferreira;maria laura brito macedo;nomes_distintos;0
+511;arthur miguel fonseca das neves;arthgr miguel fonseca das neves;substituicao;1
+512;laís barros lopes;lopes barros laís;inversao_palavras;1
+513;maria laura montenegro cassiano;marias laura montenegro cassiano;insercao;1
+514;lavínia moraes fonseca;lavínia mosaes fonseca;substituicao;1
+515;pietra aparecida guerra;davi miguel martins da guerra;mesmo_sobrenome;0
+516;gael henrique da luz câmara;nina souza moreira;nomes_distintos;0
+517;gabriel novais rocha;gabriell novais rocha;insercao;1
+518;sarah lima camargo;sarha lima camargo;transposicao;1
+519;danilo da cruz borges;luara camargo marques;nomes_distintos;0
+520;matteo correia campos;matteo viana campos;nomes_muito_semelhantes;0
+521;bryan machado oliveira;dbryan machado oliveira;insercao;1
+522;luiz fernando vieira fonseca;luiz f vieira fonseca;abreviacao;1
+523;rebeca viana leão;rebeca gabriel leão cassiano;mesmo_primeiro_nome;0
+524;vitor gabriel pires leão;fernanda machado barbosa;nomes_distintos;0
+525;daniel das neves rios;luiz fernando campos rios;mesmo_sobrenome;0
+526;eloah dias cardoso;hellena nunes leão;nomes_distintos;0
+527;cecília campos cavalcanti;CECÍLIA  CAMPOS  CAVALCANTI;capitalizacao_espacos;1
+528;luiz otávio rodrigues farias;luiz câmara fogaça;mesmo_primeiro_nome;0
+529;cauê gonçalves montenegro;acuê gonçalves montenegro;transposicao;1
+530;isabella melo mendonça;isabella borges ramos;mesmo_primeiro_nome;0
+531;alana gomes carvalho;larissa costa carvalho;mesmo_sobrenome;0
+532;yuri correia silveira;YURI  CORREIA  SILVEIRA;capitalizacao_espacos;1
+533;davi machado caldeira;davi macbhado caldeira;insercao;1
+534;daniel fogaça montenegro;daniel fogiaça montenegro;insercao;1
+535;andré souza cunha;ANDRÉ  SOUZA  CUNHA;capitalizacao_espacos;1
+536;maria sophia nunes rocha;maria garcia nunes rocha;nomes_muito_semelhantes;0
+537;otávio vargas carvalho;oávio vargas carvalho;exclusao;1
+538;amanda da conceição siqueira;AMANDA  DA  CONCEIÇÃO  SIQUEIRA;capitalizacao_espacos;1
+539;luiz felipe silva macedo;luiz f silva macedo;abreviacao;1
+540;otávio sales nunes;maria laura da mata aparecida;nomes_distintos;0
+541;maya peixoto rezende;maya maria isis peixoto rezende;nome_adicional;1
+542;davi luiz brito peixoto;DAVI  LUIZ  BRITO  PEIXOTO;capitalizacao_espacos;1
+543;josé dias ramos;josé d ramos;abreviacao;1
+544;olivia casa grande lopes;olivia casa grqnde lopes;substituicao;1
+545;enrico rodrigues ribeiro;ENRICO  RODRIGUES  RIBEIRO;capitalizacao_espacos;1
+546;giovanna viana silva;elisa mendes silva;mesmo_sobrenome;0
+547;vitória araújo azevedo;VITÓRIA  ARAÚJO  AZEVEDO;capitalizacao_espacos;1
+548;ana laura silva santos;ana lima garcia;mesmo_primeiro_nome;0
+549;isabelly cardoso teixeira;isabelly ester cardoso teixeira;nome_adicional;1
+550;maria luiza moura jesus;maria l moura jesus;abreviacao;1
+551;nicole câmara campos;nicole c campos;abreviacao;1
+552;pedro lucas almeida moura;maria liz abreu moura;mesmo_sobrenome;0
+553;arthur gabriel pires moraes;arthur gabriel pires mroaes;transposicao;1
+554;rael da rosa santos;rael d rosa saxtos;multiplas_divergencias;1
+555;julia oliveira barbosa;julia o barbosa;abreviacao;1
+556;ísis ramos garcia;ísis marques garcia;nomes_muito_semelhantes;0
+557;cauã nunes novais;cauã mathias nunes novais;nome_adicional;1
+558;yasmin garcia gonçalves;yasmin garcia goncalves;acentuacao;1
+559;mariana viana teixeira;mariana lopes teixeira;nomes_muito_semelhantes;0
+560;joão moraes leão;joao moraes leao;acentuacao;1
+561;alexandre cunha mendes;eduardo cardoso pastor;nomes_distintos;0
+562;stella da paz almeida;milena sampaio rocha;nomes_distintos;0
+563;nicolas gonçalves da costa;nicolas q da costa;multiplas_divergencias;1
+564;mariane leão santos;lívia mendonça cavalcante;nomes_distintos;0
+565;mariana silveira ramos;mariane marques cavalcante;nomes_distintos;0
+566;daniel teixeira câmara;hellena fogaça câmara;mesmo_sobrenome;0
+567;henry gabriel cardoso sampaio;henry leão cardoso sampaio;nomes_muito_semelhantes;0
+568;maria alice da rocha da luz;maria cavalcanti da rocha da luz;nomes_muito_semelhantes;0
+569;pedro miguel jesus da rosa;PEDRO  MIGUEL  JESUS  DA  ROSA;capitalizacao_espacos;1
+570;sabrina nunes alves;sabrina felipe correia costa;mesmo_primeiro_nome;0
+571;cecília das neves fernandes;maria alice viana costela;nomes_distintos;0
+572;theo castro duarte;theo ana sophia castro duarte;nome_adicional;1
+573;larissa pimenta vargas;LARISSA  PIMENTA  VARGAS;capitalizacao_espacos;1
+574;milena moura leão;mileha moura leão;substituicao;1
+575;lorena cavalcanti cardoso;lorena cavalcanti cardoo;exclusao;1
+576;calebe aparecida brito;maria clara almeida campos;nomes_distintos;0
+577;esther campos montenegro;cauã cavalcanti montenegro;mesmo_sobrenome;0
+578;leonardo nascimento duarte;heloísa pastor porto;nomes_distintos;0
+579;antonella castro gonçalves;antonella castro goncalves;acentuacao;1
+580;camila peixoto pimenta;camila sophia santos alves;mesmo_primeiro_nome;0
+581;kaique cavalcanti andrade;larissa câmara andrade;mesmo_sobrenome;0
+582;marcela dias azevedo;ana clara aparecida santos;nomes_distintos;0
+583;natália moraes nascimento;natalia moraes nascimento;acentuacao;1
+584;caio jesus fonseca;caio jesus fonsepa;substituicao;1
+585;davi lucca das neves gonçalves;davi l das neves gonçalves;abreviacao;1
+586;lívia cardoso borges;bianca campos borges;mesmo_sobrenome;0
+587;mariah moura rios;maiah moura rios;exclusao;1
+588;lorena rezende cavalcante;lorena castro aragão;mesmo_primeiro_nome;0
+589;catarina sampaio azevedo;CATARINA  SAMPAIO  AZEVEDO;capitalizacao_espacos;1
+590;joão gabriel vargas ramos;JOÃO  GABRIEL  VARGAS  RAMOS;capitalizacao_espacos;1
+591;arthur gabriel da luz novaes;arthur g da luz wovaes;multiplas_divergencias;1
+592;murilo sá da paz;murilo sa da paz;acentuacao;1
+593;vitor vieira gonçalves;emanuel freitas guerra;nomes_distintos;0
+594;maria barbosa sales;maria dante barbosa sales;nome_adicional;1
+595;apollo da cruz aparecida;maria julia fonseca aparecida;mesmo_sobrenome;0
+596;clarice novais mendes;clarice nascimento mendes;nomes_muito_semelhantes;0
+597;bruno barbosa correia;bruno b correin;multiplas_divergencias;1
+598;ryan martins freitas;marina vargas freitas;mesmo_sobrenome;0
+599;isadora moura barros;sadora moura barros;exclusao;1
+600;maria isis teixeira dias;maria p teixeira dias;multiplas_divergencias;1
+601;joão felipe monteiro abreu;joão novaes monteiro abreu;nomes_muito_semelhantes;0
+602;emanuel gonçalves silva;emanuel montenegro oliveira;mesmo_primeiro_nome;0
+603;enzo gabriel da cruz novaes;alice vasconcelos sales;nomes_distintos;0
+604;vinícius rezende viana;vinicius rezende viana;acentuacao;1
+605;eloah da cunha barros;esther rios rezende;nomes_distintos;0
+606;julia cirino vargas;JULIA  CIRINO  VARGAS;capitalizacao_espacos;1
+607;renan macedo pimenta;renan mrcedo pimenta;substituicao;1
+608;lunna dias leão;lunna dias leao;acentuacao;1
+609;stella silveira correia;stella s correia;multiplas_divergencias;1
+610;ísis melo sá;isis melo sa;acentuacao;1
+611;amanda marques siqueira;amanda fernandes siqueira;nomes_muito_semelhantes;0
+612;clara nascimento da mota;stephany cavalcante duarte;nomes_distintos;0
+613;gabriel teixeira aparecida;gabriel ramos aparecida;nomes_muito_semelhantes;0
+614;vinicius silva oliveira;eduardo monteiro oliveira;mesmo_sobrenome;0
+615;sara fonseca barbosa;evelyn santos barbosa;mesmo_sobrenome;0
+616;maitê araújo marques;maite araujo marques;acentuacao;1
+617;melina jesus novaes;maria luiza araújo novaes;mesmo_sobrenome;0
+618;paulo pimenta da paz;paulo p da paz;abreviacao;1
+619;joão lucas viana costela;noah araújo nunes;nomes_distintos;0
+620;juliana macedo aparecida;juliana dias aparecida;nomes_muito_semelhantes;0
+621;antony pimenta rezende;lucas macedo ferreira;nomes_distintos;0
+622;dom rodrigues da mota;yasmin nunes ribeiro;nomes_distintos;0
+623;erick macedo campos;renan costela sousa;nomes_distintos;0
+624;benjamin dias brito;benjamin dias brtio;transposicao;1
+625;theo leão silveira;antonella da mata silveira;mesmo_sobrenome;0
+626;joão guilherme oliveira gomes;lavínia cirino mendonça;nomes_distintos;0
+627;isabela peixoto araújo;isabela pexoto araújo;exclusao;1
+628;lara da rocha cassiano;cara d rocha cassiano;multiplas_divergencias;1
+629;lucas machado martins;ana sophia jesus martins;mesmo_sobrenome;0
+630;lívia oliveira machado;lívia dias machado;nomes_muito_semelhantes;0
+631;luana cirino rodrigues;gabrielly barros vargas;nomes_distintos;0
+632;lorenzo da paz rodrigues;lorenzo sales paz rodrigues;nomes_muito_semelhantes;0
+633;elisa pastor alves;clarice nunes alves;mesmo_sobrenome;0
+634;calebe teixeira abreu;júlia carvalho pires;nomes_distintos;0
+635;ayla pires dias;ayla pires dizas;insercao;1
+636;vinicius câmara da mata;vinicius cassiano sá;mesmo_primeiro_nome;0
+637;rodrigo silva casa grande;rodrigo silva casa graned;transposicao;1
+638;cecília marques da cunha;cecília henrique martins da rosa;mesmo_primeiro_nome;0
+639;daniel carvalho montenegro;DANIEL  CARVALHO  MONTENEGRO;capitalizacao_espacos;1
+640;cecília alves leão;cecívia alves leão;substituicao;1
+641;henry leão pacheco;henry leao pacheco;acentuacao;1
+642;josué rodrigues alves;josué freitas mendonça;mesmo_primeiro_nome;0
+643;luiz miguel cunha fernandes;luiz miguel cunwa fernandes;substituicao;1
+644;josué moreira cassiano;josué m cassiano;abreviacao;1
+645;larissa nogueira andrade;eloah sampaio nascimento;nomes_distintos;0
+646;erick cirino lopes;manuela novais novais;nomes_distintos;0
+647;yuri moreira marques;yuri viana sampaio;mesmo_primeiro_nome;0
+648;antonella sampaio leão;antonelll s leão;multiplas_divergencias;1
+649;luigi pinto marques;luigi into marques;exclusao;1
+650;guilherme viana da paz;guilherme ferreira jesus;mesmo_primeiro_nome;0
+651;joão guilherme andrade da paz;joão guilehrme andrade da paz;transposicao;1
+652;giovanna viana moura;giovanna v moura;multiplas_divergencias;1
+653;luna andrade cardoso;cardoso andrade luna;inversao_palavras;1
+654;maria alice da mata gomes;maria cavalcante da mata gomes;nomes_muito_semelhantes;0
+655;ana carolina da luz leão;ana gomes sousa;mesmo_primeiro_nome;0
+656;antonella rodrigues carvalho;antonella rezende monteiro;mesmo_primeiro_nome;0
+657;manuella freitas freitas;freitas freitas manuella;inversao_palavras;1
+658;isabella vasconcelos duarte;bento porto da mata;nomes_distintos;0
+659;júlia farias silva;julia farias silva;acentuacao;1
+660;benjamim ribeiro da rosa;noah moreira pereira;nomes_distintos;0
+661;rodrigo martins campos;rodrigo vitor martins campos;nome_adicional;1
+662;yasmin gomes cirino;yasmin garcia freitas;mesmo_primeiro_nome;0
+663;alícia da costa da rosa;alícia da costa da roas;transposicao;1
+664;melissa vargas leão;lavínia sampaio guerra;nomes_distintos;0
+665;natália viana montenegro;natália viana montenergo;transposicao;1
+666;joão guilherme silva farias;joão maria júlia guilherme silva farias;nome_adicional;1
+667;luiz miguel nogueira da rocha;rocha da nogueira miguel luiz;inversao_palavras;1
+668;liz guerra lima;liz andrade lima;nomes_muito_semelhantes;0
+669;daniela barbosa gonçalves;daniela barbsa gonçalves;exclusao;1
+670;ana júlia cavalcante castro;ana j cavalcante castro;abreviacao;1
+671;vinícius pimenta mendes;vinicius pimenta mendes;acentuacao;1
+672;camila câmara farias;camila câmaa farias;exclusao;1
+673;manuela rodrigues nunes;manuela rodjrigues nunes;insercao;1
+674;apollo santos rocha;apollo oliveira rocha;nomes_muito_semelhantes;0
+675;heloísa cardoso peixoto;helyísa cardoso peixoto;substituicao;1
+676;elisa pimenta alves;elisa camargo alves;nomes_muito_semelhantes;0
+677;maysa almeida borges;maysa isabel almeida borges;nome_adicional;1
+678;maria sophia ribeiro mendonça;arthur gabriel abreu nascimento;nomes_distintos;0
+679;marcos vinicius duarte pereira;marcos vinicius duarte pereiira;insercao;1
+680;isabela pastor brito;bárbara da rosa brito;mesmo_sobrenome;0
+681;raul montenegro novais;rau montenegro novais;exclusao;1
+682;emanuelly nogueira rodrigues;luiz felipe teixeira melo;nomes_distintos;0
+683;bárbara vargas pinto;bárbara vajgas pinto;substituicao;1
+684;théo souza mendes;theo souza mendes;acentuacao;1
+685;stephany sales ramos;luiz felipe novais cavalcante;nomes_distintos;0
+686;maria julia andrade da paz;MARIA  JULIA  ANDRADE  DA  PAZ;capitalizacao_espacos;1
+687;ana sophia silva sousa;ana pinto silva sousa;nomes_muito_semelhantes;0
+688;nicolas freitas dias;nicouas f dias;multiplas_divergencias;1
+689;brenda da rosa albuquerque;brenda d rosk albuquerque;multiplas_divergencias;1
+690;rael moreira rodrigues;lívia albuquerque albuquerque;nomes_distintos;0
+691;samuel rodrigues guerra;samuel ana cecília rodrigues guerra;nome_adicional;1
+692;otávio correia sousa;otávio c sousa;multiplas_divergencias;1
+693;ryan oliveira moreira;lucca rodrigues garcia;nomes_distintos;0
+694;luiz gustavo andrade gonçalves;luiz gustavo andrade goncalves;acentuacao;1
+695;natália gomes martins;natália gomes marktins;insercao;1
+696;ísis nogueira da rocha;ísis n da rocha;abreviacao;1
+697;luísa cunha borges;guilherme carvalho sá;nomes_distintos;0
+698;luiz fernando vasconcelos rodrigues;luiz fernadno vasconcelos rodrigues;transposicao;1
+699;maria cecília nunes souza;maya novaes moraes;nomes_distintos;0
+700;bruno da rocha fonseca;bruno camargo rocha fonseca;nomes_muito_semelhantes;0

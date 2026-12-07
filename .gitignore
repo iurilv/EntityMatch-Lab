@@ -1,0 +1,49 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Database files and dumps
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql
+*.bak
+
+# Original experimental data - pending privacy review
+casos_teste.csv
+ranking_algoritmos.csv
+resultado_comparativo.csv
+results/baseline/
+
+# Temporary files
+novo 9.txt
+*.tmp
+*.log
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+# Original dataset - pending privacy review
+datasets/casos_teste_original.csv

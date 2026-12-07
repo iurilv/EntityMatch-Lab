@@ -1,0 +1,71 @@
+﻿Cenario;Estrategia;Pesos;Threshold;Total_Pares;TP;TN;FP;FN;Accuracy;Precision;Recall;F1_Score
+abreviacao;Baseline_Token_Set;Token_Set=100%;87;35;35;0;0;0;100.0;100.0;100.0;100.0
+acentuacao;Baseline_Token_Set;Token_Set=100%;87;35;35;0;0;0;100.0;100.0;100.0;100.0
+capitalizacao_espacos;Baseline_Token_Set;Token_Set=100%;87;35;35;0;0;0;100.0;100.0;100.0;100.0
+exclusao;Baseline_Token_Set;Token_Set=100%;87;35;35;0;0;0;100.0;100.0;100.0;100.0
+insercao;Baseline_Token_Set;Token_Set=100%;87;35;35;0;0;0;100.0;100.0;100.0;100.0
+inversao_palavras;Baseline_Token_Set;Token_Set=100%;87;35;35;0;0;0;100.0;100.0;100.0;100.0
+mesmo_primeiro_nome;Baseline_Token_Set;Token_Set=100%;87;70;0;70;0;0;100.0;0.0;0.0;0.0
+mesmo_sobrenome;Baseline_Token_Set;Token_Set=100%;87;70;0;70;0;0;100.0;0.0;0.0;0.0
+multiplas_divergencias;Baseline_Token_Set;Token_Set=100%;87;35;20;0;0;15;57.14285714285714;100.0;57.14285714285714;72.72727272727273
+nome_adicional;Baseline_Token_Set;Token_Set=100%;87;35;35;0;0;0;100.0;100.0;100.0;100.0
+nomes_distintos;Baseline_Token_Set;Token_Set=100%;87;140;0;140;0;0;100.0;0.0;0.0;0.0
+nomes_muito_semelhantes;Baseline_Token_Set;Token_Set=100%;87;70;0;54;16;0;77.14285714285715;0.0;0.0;0.0
+substituicao;Baseline_Token_Set;Token_Set=100%;87;35;35;0;0;0;100.0;100.0;100.0;100.0
+transposicao;Baseline_Token_Set;Token_Set=100%;87;35;35;0;0;0;100.0;100.0;100.0;100.0
+abreviacao;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+acentuacao;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+capitalizacao_espacos;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+exclusao;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+insercao;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+inversao_palavras;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+mesmo_primeiro_nome;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;70;0;70;0;0;100.0;0.0;0.0;0.0
+mesmo_sobrenome;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;70;0;70;0;0;100.0;0.0;0.0;0.0
+multiplas_divergencias;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;35;21;0;0;14;60.0;100.0;60.0;75.0
+nome_adicional;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+nomes_distintos;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;140;0;140;0;0;100.0;0.0;0.0;0.0
+nomes_muito_semelhantes;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;70;0;49;21;0;70.0;0.0;0.0;0.0
+substituicao;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+transposicao;E01_Original;Token_Set=40% | Jaro_Winkler=30% | Token_Sort=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+abreviacao;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+acentuacao;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+capitalizacao_espacos;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+exclusao;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+insercao;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+inversao_palavras;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+mesmo_primeiro_nome;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;70;0;70;0;0;100.0;0.0;0.0;0.0
+mesmo_sobrenome;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;70;0;70;0;0;100.0;0.0;0.0;0.0
+multiplas_divergencias;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;35;21;0;0;14;60.0;100.0;60.0;75.0
+nome_adicional;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+nomes_distintos;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;140;0;140;0;0;100.0;0.0;0.0;0.0
+nomes_muito_semelhantes;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;70;0;50;20;0;71.42857142857143;0.0;0.0;0.0
+substituicao;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+transposicao;E02_Complementar;Token_Set=40% | Jaro=30% | WRatio=30%;85;35;35;0;0;0;100.0;100.0;100.0;100.0
+abreviacao;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;35;33;0;0;2;94.28571428571428;100.0;94.28571428571428;97.05882352941177
+acentuacao;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;35;35;0;0;0;100.0;100.0;100.0;100.0
+capitalizacao_espacos;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;35;35;0;0;0;100.0;100.0;100.0;100.0
+exclusao;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;35;35;0;0;0;100.0;100.0;100.0;100.0
+insercao;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;35;35;0;0;0;100.0;100.0;100.0;100.0
+inversao_palavras;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;35;35;0;0;0;100.0;100.0;100.0;100.0
+mesmo_primeiro_nome;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;70;0;70;0;0;100.0;0.0;0.0;0.0
+mesmo_sobrenome;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;70;0;70;0;0;100.0;0.0;0.0;0.0
+multiplas_divergencias;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;35;22;0;0;13;62.857142857142854;100.0;62.857142857142854;77.19298245614034
+nome_adicional;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;35;35;0;0;0;100.0;100.0;100.0;100.0
+nomes_distintos;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;140;0;140;0;0;100.0;0.0;0.0;0.0
+nomes_muito_semelhantes;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;70;0;51;19;0;72.85714285714285;0.0;0.0;0.0
+substituicao;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;35;35;0;0;0;100.0;100.0;100.0;100.0
+transposicao;E03_Alternativo;Token_Set=40% | WRatio=30% | Cosine=30%;82;35;35;0;0;0;100.0;100.0;100.0;100.0
+abreviacao;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;35;32;0;0;3;91.42857142857143;100.0;91.42857142857143;95.52238805970148
+acentuacao;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;35;35;0;0;0;100.0;100.0;100.0;100.0
+capitalizacao_espacos;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;35;35;0;0;0;100.0;100.0;100.0;100.0
+exclusao;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;35;35;0;0;0;100.0;100.0;100.0;100.0
+insercao;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;35;35;0;0;0;100.0;100.0;100.0;100.0
+inversao_palavras;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;35;35;0;0;0;100.0;100.0;100.0;100.0
+mesmo_primeiro_nome;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;70;0;70;0;0;100.0;0.0;0.0;0.0
+mesmo_sobrenome;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;70;0;70;0;0;100.0;0.0;0.0;0.0
+multiplas_divergencias;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;35;22;0;0;13;62.857142857142854;100.0;62.857142857142854;77.19298245614034
+nome_adicional;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;35;35;0;0;0;100.0;100.0;100.0;100.0
+nomes_distintos;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;140;0;140;0;0;100.0;0.0;0.0;0.0
+nomes_muito_semelhantes;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;70;0;39;31;0;55.714285714285715;0.0;0.0;0.0
+substituicao;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;35;35;0;0;0;100.0;100.0;100.0;100.0
+transposicao;E04_Otimizado;Token_Set=10% | Jaro=0% | WRatio=0% | Cosine=90%;72;35;35;0;0;0;100.0;100.0;100.0;100.0
